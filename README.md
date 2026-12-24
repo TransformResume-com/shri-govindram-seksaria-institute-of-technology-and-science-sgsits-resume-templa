@@ -15,6 +15,14 @@ SGSITS, Indore Resume Template for placement. A one-page A4 resume for SGSITS In
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Shri Govindram Seksaria Institute of Technology and Science (SGSITS) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Shri Govindram Seksaria Institute of Technology and Science resume template, Shri Govindram Seksaria Institute of Technology and Science resume, Shri Govindram Seksaria Institute of Technology and Science CV, SGSITS resume template, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
